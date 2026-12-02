@@ -76,6 +76,15 @@ Changes during class:
 	* Edited the katamari object to support a collectibles list and now has ~3 working methods
 	* Added a rigidbody and an animator to the mesh of the player (not the player instance, but the mesh which is a child)
 
+### W10
+#### In-Class Final Report (Part 2)
+
+Updated Google Drawings Link (There weren't many edits so I made my own version): https://docs.google.com/drawings/d/1gOOYwYs2AcDjrHOuUTsuXqtptzxP3A7B5KuaoaUuw0M/edit
+
+Changes during class:
+	* Finished scripting the NPC script
+	* Additional world building + Terrain editing (Flatening terrain)
+	* Finished the explosion vfx for the npcs
 
 ## Open-Source Assets
 ### W1
